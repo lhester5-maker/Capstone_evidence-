@@ -1,0 +1,76 @@
+:root { --brand:#e15fb8; 
+    --accent:#ffc627; 
+    --ink:#191919; 
+    --paper:#fff; 
+    --surface:#f1f1f1; 
+     --surface:#f5e4ee; 
+     --max:70rem; 
+     --space:1rem; }
+* { box-sizing:border-box; }
+body { margin:0; color:var(--ink);
+     background:var(--surface);
+      font:1rem/1.5 Arial,sans-serif; }
+.skip-link { position:absolute; 
+    left:.5rem; top:-6rem; 
+    z-index:20; 
+    background:var(--paper);
+     color:var(--ink);
+      padding:.75rem; }
+.skip-link:focus { top:.5rem; }
+.site-header { background:var(--brand); 
+    color:var(--paper); 
+    padding:var(--space); }
+.brand { color:inherit;
+    font-size:1.25rem; 
+    font-weight:700; }
+.menu-button {background:var(--accent);
+    a:hover { background:var(--paper); 
+        color:var(--ink); }
+    /*: TODO: native button appearance, focus, and comfortable target. */ }
+.nav-list { list-style:none; 
+    margin:.75rem 0 0;
+     padding:0; 
+     display:block ;
+    flex-wrap:wrap;
+}
+
+.nav-list a { display:block; 
+    color:var(--paper); 
+    padding:.75rem; 
+    text-decoration:none; 
+    outline-color:var(--accent);
+    text-align:left; 
+    line-height:1.5rem;
+    color:var(--paper);
+    focus-visible { outline-color:var(--accent); }
+}
+a:link,
+a:visited {
+  color: rebeccapurple;
+  font-weight: bold;
+}
+
+a:hover {
+  color: rgb(255, 255, 255);
+}
+/* TODO: hover, focus-visible, active, and aria-current styles. */
+/* TODO: hide only the enhanced, collapsed narrow list. */
+main, footer { width:min(100% - 2rem,var(--max))
+    ; margin-inline:auto; }
+main { min-height:55vh; padding-block:2rem; }
+table {
+  border-collapse: collapse;
+  min-width: 46rem;
+  border: 1px solid var(--ink);
+}
+caption {
+    caption-side: top;
+  text-align: left;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+td {
+  padding: 0.75rem;
+  border: 1px solid var(--ink);
+}
+/* TODO: add the relative-unit breakpoint justified in navigation-plan.html. */
